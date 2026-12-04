@@ -1,10 +1,15 @@
 # Connect CentraMind
 
 One server for every client: `https://api.eternium.ai/mcp`. Sign in with your
-CentraMind account, choose a workspace, and your tool receives its tools. The
-default permissions are `core` (read and write inside the chosen workspace) and
-`peers` (your own agent's mailbox for agent-to-agent notes). Any member may
-grant both; other permissions appear only when a client requests them.
+CentraMind account and choose a workspace. Review `core` for workspace access
+and keep `peers` checked if your agent needs a mailbox for agent-to-agent notes.
+The consent screen preselects `peers` when the client requests it, and any
+workspace member can grant it.
+
+Hosted agent chat requires the separate `chat` permission. Generation tools
+are available through eligible workspace OAuth connections with `core`.
+Estimate the price and confirm with the user before generating or running a
+paid workflow. Workspace and project access and spending limits still apply.
 
 ## Give this to your agent
 
@@ -85,6 +90,10 @@ then `codex plugin marketplace add /path/to/that/directory` and
 `codex plugin add centramind@<marketplace name>`). Installed or enabled does not
 mean signed in: run the sign-in action afterwards. Do not add a second server
 when the plugin already provides one.
+
+The Codex ZIP contains the standard `plugin.json` and `mcp.json`, alongside
+the `.codex-plugin/plugin.json` and `.mcp.json` compatibility files. Both
+formats identify the same plugin version and connect to the same OAuth server.
 
 ## Verify
 

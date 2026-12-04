@@ -60,7 +60,9 @@ Skip this step when it is already signed in: in Claude Code the status from step
 
 Tell the user, before anything opens:
 
-> A browser window will open to sign in to CentraMind. Pick the workspace whose credits this agent should use. On the consent screen, keep **core** checked and also check **peers** (your agent's mailbox), then approve.
+> A browser window will open to sign in to CentraMind. Pick the workspace whose credits this agent should use. Review **core** for workspace access and leave **peers** checked if your agent should have its own mailbox.
+
+Hosted agent chat requires a separate `chat` grant. Eligible workspace connections can use generation tools with `core`. Ask for approval before any paid operation.
 
 Then start sign-in:
 
